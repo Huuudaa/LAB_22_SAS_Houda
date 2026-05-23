@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">LAB_22_SAS_Houda</string>
+
+    <!-- Labels des sections JNI -->
+    <string name="label_hello">1. helloFromJNI()</string>
+    <string name="label_fact">2. factorial(10)</string>
+    <string name="label_reverse">3. reverseString(&quot;JNI is powerful!&quot;)</string>
+    <string name="label_array">4. sumArray( 10, 20, 30, 40, 50 )</string>
+
+    <!-- Textes de chargement par défaut -->
+    <string name="loading">Chargement...</string>
+    <string name="calcul">Calcul en cours...</string>
+    <string name="inversion">Inversion en cours...</string>
+    <string name="sommation">Sommation en cours...</string>
+
+    <!-- En-tete et pied de page -->
+    <string name="app_subtitle">Java &lt;&gt; C++ via NDK</string>
+    <string name="footer">Lab 22 - SAS Houda | NDK + CMake + JNI</string>
+</resources>

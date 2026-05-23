@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- ══ En-tête ══════════════════════════════════════════════════════ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="JNI Demo"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#58A6FF"
+            android:gravity="center"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Java &lt;&gt; C++ via NDK"
+            android:textSize="12sp"
+            android:textColor="#8B949E"
+            android:gravity="center"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="22dp" />
+
+        <!-- ══ SECTION 1 : helloFromJNI ══════════════════════════════════════ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. helloFromJNI()"
+            android:textSize="12sp"
+            android:textColor="#8B949E"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="6dp" />
+
+        <Button
+            android:id="@+id/btnHello"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Appeler helloFromJNI()"
+            android:textColor="#0D1117"
+            android:backgroundTint="#58A6FF"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvHello"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-- resultat --"
+            android:textSize="15sp"
+            android:textColor="#C9D1D9"
+            android:padding="14dp"
+            android:background="@drawable/card_bg"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="22dp" />
+
+        <!-- ══ SECTION 2 : factorial ══════════════════════════════════════════ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. factorial(n)"
+            android:textSize="12sp"
+            android:textColor="#8B949E"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etFactorial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Entrer n (ex: 10, -5, 20)"
+            android:inputType="numberSigned"
+            android:textColor="#C9D1D9"
+            android:textColorHint="#484F58"
+            android:backgroundTint="#30363D"
+            android:fontFamily="monospace"
+            android:padding="10dp"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <Button
+                android:id="@+id/btnFact10"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="n=10"
+                android:textColor="#0D1117"
+                android:backgroundTint="#3FB950"
+                android:fontFamily="monospace"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnFactNeg"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="n=-5"
+                android:textColor="#0D1117"
+                android:backgroundTint="#F85149"
+                android:fontFamily="monospace"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnFact20"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="n=20"
+                android:textColor="#0D1117"
+                android:backgroundTint="#D29922"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnFactCalc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculer factorial(n)"
+            android:textColor="#0D1117"
+            android:backgroundTint="#58A6FF"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvFact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-- resultat --"
+            android:textSize="15sp"
+            android:textColor="#C9D1D9"
+            android:padding="14dp"
+            android:background="@drawable/card_bg"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="22dp" />
+
+        <!-- ══ SECTION 3 : reverseString ══════════════════════════════════════ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. reverseString(s)"
+            android:textSize="12sp"
+            android:textColor="#8B949E"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etReverse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Entrer une chaine (ex: JNI is powerful!)"
+            android:inputType="text"
+            android:textColor="#C9D1D9"
+            android:textColorHint="#484F58"
+            android:backgroundTint="#30363D"
+            android:fontFamily="monospace"
+            android:padding="10dp"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <Button
+                android:id="@+id/btnRevJNI"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="JNI test"
+                android:textColor="#0D1117"
+                android:backgroundTint="#3FB950"
+                android:fontFamily="monospace"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnRevEmpty"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="vide"
+                android:textColor="#0D1117"
+                android:backgroundTint="#D29922"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnReverseCalc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Inverser la chaine"
+            android:textColor="#0D1117"
+            android:backgroundTint="#58A6FF"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvReverse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-- resultat --"
+            android:textSize="15sp"
+            android:textColor="#C9D1D9"
+            android:padding="14dp"
+            android:background="@drawable/card_bg"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="22dp" />
+
+        <!-- ══ SECTION 4 : sumArray ════════════════════════════════════════════ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. sumArray(int[])"
+            android:textSize="12sp"
+            android:textColor="#8B949E"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etArray"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Entrer des entiers separes par virgule (ex: 10,20,30)"
+            android:inputType="text"
+            android:textColor="#C9D1D9"
+            android:textColorHint="#484F58"
+            android:backgroundTint="#30363D"
+            android:fontFamily="monospace"
+            android:padding="10dp"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <Button
+                android:id="@+id/btnArr5"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="10..50"
+                android:textColor="#0D1117"
+                android:backgroundTint="#3FB950"
+                android:fontFamily="monospace"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnArrEmpty"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="vide"
+                android:textColor="#0D1117"
+                android:backgroundTint="#D29922"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnArrayCalc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculer la somme"
+            android:textColor="#0D1117"
+            android:backgroundTint="#58A6FF"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvArray"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-- resultat --"
+            android:textSize="15sp"
+            android:textColor="#C9D1D9"
+            android:padding="14dp"
+            android:background="@drawable/card_bg"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="22dp" />
+
+        <!-- Pied de page -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lab 22 - SAS Houda | NDK + CMake + JNI"
+            android:textSize="10sp"
+            android:textColor="#484F58"
+            android:gravity="center"
+            android:fontFamily="monospace"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+</ScrollView>
