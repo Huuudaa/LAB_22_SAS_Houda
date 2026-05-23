@@ -15,9 +15,12 @@ Ce laboratoire construit une application Android **JNIDemo** capable de communiq
 - Gérer les erreurs fréquentes (`UnsatisfiedLinkError`, overflow, null)
 - Lire les logs natifs dans Logcat
 - Appliquer les bonnes pratiques JNI (libération mémoire, réduction des allers-retours)
+---
+## Demonstration
+
+https://youtube.com/shorts/9DgtcoGz1x8?feature=share
 
 ---
-
 ## Architecture
 
 ```
